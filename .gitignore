@@ -1,0 +1,3 @@
+
+# Rebuildable Maven output; preserve source documents and historic inputs.
+/target/

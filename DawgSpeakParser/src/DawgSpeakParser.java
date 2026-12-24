@@ -5,7 +5,6 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 
-import org.apache.commons.lang3.StringEscapeUtils;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import org.jsoup.Jsoup;
@@ -53,7 +52,7 @@ public class DawgSpeakParser {
 	public DawgSpeakParser(){
 		try {
 			//load the driver
-			Class.forName("com.mysql.jdbc.Driver");
+			Class.forName("com.mysql.cj.jdbc.Driver");
 			//set the username and password for accessing the database
 			conn = DriverManager.getConnection(JDBC_URL, USERNAME,PASSWORD);
 			//Prep the preparedstatement for insertion
